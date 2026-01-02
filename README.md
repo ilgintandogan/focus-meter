@@ -1,8 +1,8 @@
-# 🎯 Real-Time Focus Meter Using Computer Vision
+#  Real-Time Focus Meter Using Computer Vision
 
 A real-time computer vision application that estimates user focus level based on facial landmark analysis using a webcam.
 
-## ✨ Features
+##  Features
 - Face detection using MediaPipe Face Mesh
 - Eye open / closed detection (Eye Aspect Ratio)
 - Head orientation analysis (looking center vs away)
@@ -10,14 +10,14 @@ A real-time computer vision application that estimates user focus level based on
 - Visual focus progress bar
 - Attention loss warning overlay
 
-## 🧠 How It Works
+## How It Works
 1. Webcam captures live video
 2. Facial landmarks are extracted in real time
 3. Eye openness and head orientation are analyzed
 4. A dynamic focus score is updated based on user behavior
 5. Visual feedback and warnings are displayed on screen
 
-## 🛠️ Tech Stack
+## Tech Stack
 - Python
 - OpenCV
 - MediaPipe
